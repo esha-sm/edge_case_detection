@@ -1,0 +1,7 @@
+dataset/
+train/
+test/
+val/
+
+*.h5
+*.keras
