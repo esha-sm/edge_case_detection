@@ -6,7 +6,7 @@ The goal is to classify driving images into:
 
 This helps improve the safety and reliability of autonomous systems.
 
-## 🧠 Model
+## Model
 A **Convolutional Neural Network (CNN)** was used for classification.
 
 ### Architecture:
@@ -27,16 +27,5 @@ A **Convolutional Neural Network (CNN)** was used for classification.
 - Try transfer learning (ResNet, EfficientNet)
 
 
-## References
-- Kaggle: 100K Vehicle Dashcam Dataset  
-- TensorFlow Documentation  
-- Keras ImageDataGenerator Documentation  
-- Seaborn Visualization Library  
-- Scikit-learn (Confusion Matrix)
 
----
 
-## 🎯 Conclusion
-This project demonstrates that CNN-based models can effectively detect edge-case scenarios in driving environments with high accuracy. Detecting such scenarios is crucial for improving the safety of autonomous driving systems.
-
----
